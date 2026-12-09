@@ -1,0 +1,21 @@
+;;; Measurements info: 
+;;; ------------------------
+;;; |  param_name  |  uof  |
+;;; ------------------------
+;;; | elapsed_time |   s   |
+;;; |  cpu_usage   |   %   |
+;;; |  mem_usage   |   Mb  |
+;;; ------------------------
+;;; Measurements data 
+;;; {'execute': {'elapsed_time': {'min': 0.5655922099977033, 'mean': 0.5655922099977033, 'max': 0.5655922099977033, 'count': 1}}, 'merge_ordinato': {'elapsed_time': {'min': 5.382100061979145e-05, 'mean': 0.0006371947499567743, 'max': 0.002411633999145124, 'count': 137}}, 'generate_children': {'elapsed_time': {'min': 0.0002570569995441474, 'mean': 0.0031956652043719563, 'max': 0.009482670997385867, 'count': 138}}, '__GLOBAL': {'cpu_usage': {'min': 0.0, 'mean': 0.0027963139497934443, 'max': 8.8, 'count': 3148}, 'mem_usage': {'min': 55.9921875, 'mean': 55.9921875, 'max': 55.9921875, 'count': 3148}}}
+;;; GlobalNumCellsEq1: 18
+;;; MaxNumCellsEq1PerRow: 5
+;;; MeanNumCellsEq1PerRow: 2.5714285714285716
+;;; Input matrix shape (N,M): (7,19)
+;;; Total MHS found: 0
+;;; Cardinality (min,max): (0,0)
+;;; Number of generated hypotesis per level: [(0,1),(1,17),(2,136),(3,121),(4,1),(5,0),(6,0),(7,0),(8,0),(9,0),(10,0),(11,0),(12,0),(13,0),(14,0),(15,0),(16,0),(17,0)]
+;;; Interrupted: False
+;;; |M'|: 17
+;;; M'  2(o1) 3(z2) 4(z3) 5(z4) 6(z5) 7(o2) 8(z6) 9(z7) 10(z8) 11(z9) 12(o3) 13(z10) 15(z12) 16(o4) 17(z13) 18(z14) 19(o5)
+;;; Map 1(z1) 2(o1) 3(z2) 4(z3) 5(z4) 6(z5) 7(o2) 8(z6) 9(z7) 10(z8) 11(z9) 12(o3) 13(z10) 14(z11) 15(z12) 16(o4) 17(z13) 18(z14) 19(o5)
