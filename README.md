@@ -52,7 +52,8 @@ riscriverlo: usare una copia di lavoro se si vogliono conservare risultati
 esistenti. L'enumerazione completa può richiedere tempo e memoria crescenti con
 la dimensione dell'istanza.
 
-## Nota sui documenti
+## Relazione
 
-La relazione e i relativi sorgenti non sono inclusi nella versione pubblica
-perché riportano dati identificativi degli autori.
+[Relazione completa (PDF)](Relazione/Relazione.pdf).
+
+I sorgenti della relazione non sono inclusi.

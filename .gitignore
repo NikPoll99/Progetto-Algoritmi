@@ -14,5 +14,6 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Report and LaTeX source contain author identifiers
-/Relazione/
+# Keep the report PDF; omit its sources and generated files
+/Relazione/*
+!/Relazione/Relazione.pdf
